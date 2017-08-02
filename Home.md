@@ -1,1 +1,10 @@
-Welcome to the shift_ware wiki!
+
+* [[SHIFT wareとは|about_shiftware]]
+* [[Get Started | get_started]]
+* [[SHIFTware用語定義 | glossary]]
+* [[SHIFTware概観 | overview]]
+* [[SHIFTwareの使い方 | how_to_use]]
+* [[ロール開発ガイド | developer_guide]]
+* [[ コミュニケーションと貢献 | communication ]]
+* [[ FAQ | faq ]]
+* [[ リリースノート/バグ情報 | release_notes]] 
