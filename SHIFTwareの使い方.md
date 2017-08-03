@@ -1,4 +1,3 @@
-# SHIFTwareの使い方
 * [[SHIFT ware 適用の概観|Overview]]
 * [[利用要件|Requirements]]
 * [[利用時の注意事項|Notes]]
