@@ -7,7 +7,7 @@
   * ansible
   * serverspec
 * 利用時の注意事項
-* インストール
+* SHIFT ware のインストール
   * コントロールマシンの導入
   * SHIFTware のインストール
   * Excel2YAML の入手
@@ -18,7 +18,7 @@
   * Shift_Env
   * Shift_Log
   * Shift_Tmp
-* 実行方法
+* SHIFT ware の実行方法
   * PreDev Tool
   * Excel2YAML
   * Ansible Role
