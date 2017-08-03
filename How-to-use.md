@@ -1,4 +1,4 @@
-* SHIFT ware 適用手順概観
+* SHIFT ware 適用の概観
 * 利用要件
   * OS
   * ソフトウェアバージョン
