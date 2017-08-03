@@ -3,7 +3,7 @@
 * [[Get Started | Get Started]]
 * [[SHIFTware用語定義 | Glossary]]
 * [[SHIFTware概観 | Overview]]
-* [[SHIFTwareの使い方 | How to use]]
+* [[SHIFT ware の使い方 | SHIFT ware の使い方]]
 * [[ロール開発ガイド | Developer Guide]]
 * [[ コミュニケーションと貢献 | Communication ]]
 * [[ FAQ | FAQ ]]
