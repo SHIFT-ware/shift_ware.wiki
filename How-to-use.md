@@ -1,0 +1,28 @@
+* SHIFT ware 適用手順概観
+* 利用要件
+  * OS
+  * ソフトウェアバージョン
+  * python
+  * ruby
+  * ansible
+  * serverspec
+* 利用時の注意事項
+* インストール
+  * コントロールマシンの導入
+  * SHIFTware のインストール
+  * Excel2YAML の入手
+* SHIFT ware のディレクトリ構造
+  * Ansible
+  * Serverspec
+  * Shift_Bin
+  * Shift_Env
+  * Shift_Log
+  * Shift_Tmp
+* 実行方法
+  * PreDev Tool
+  * Excel2YAML
+  * Ansible Role
+  * Serverspec Role
+  * PostDev Tool
+  * その他の Tool
+  * SHIFT ware の出力ログについて
