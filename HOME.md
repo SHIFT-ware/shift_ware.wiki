@@ -1,5 +1,5 @@
 
-* [[SHIFT wareとは|About SHIFT　ware]]
+* [[SHIFT wareとは|About SHIFT ware]]
 * [[Get Started | Get Started]]
 * [[SHIFTware用語定義 | Glossary]]
 * [[SHIFTware概観 | Overview]]
