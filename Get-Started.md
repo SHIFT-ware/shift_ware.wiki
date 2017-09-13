@@ -2,7 +2,7 @@ SHIFT wareを一通り体感してみましょう。
 
 ## Get Startedのゴール
 
-この章では以下の環境でSHIFT wareを利用します。
+この章では以下の環境にSHIFT wareを利用し、ターゲットマシン(Linux/Windows)のOS設定を行うシナリオを取り上げます。
 
 ## コントロールマシンのセットアップ
 
