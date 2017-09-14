@@ -1,17 +1,17 @@
-SHIFT wareを一通り体感してみましょう。
+SHIFT wareを一通り体験してみましょう。
 
 ## Get Startedのゴール
 
-この章では、SHIFT wareを利用してターゲットマシン(Linux/Windows)のOS設定を行うシナリオを取り上げます。
+ここではSHIFT wareを利用してターゲットマシン(Linux/Windows)のOS設定を行うシナリオを取り上げます。
 
 ![GetStartedの環境](https://github.com/SHIFT-ware/shift_ware/wiki/images/GetStarted.png)
 
-| マシン名        | 役割                                        | 備考                         |
-|:---------------|:-------------------------------------------|:-----------------------------|
-| ツール実行PC    | Excel2YAMLツールを実行するWindowsマシン        | Microsoft Excelを事前に導入済 |
-| コントロールマシン | SHIFT wareを実行するLinuxマシン               |              |
-| ターゲットマシン1 | SHIFT wareによってOS設定が行われるLinuxマシン    |              |
-| ターゲットマシン2 | SHIFT wareによってOS設定が行われるWindowsマシン  |              |
+| マシン名        | 役割                          | 備考                         |
+|:---------------|:-----------------------------|:-----------------------------|
+| ツール実行PC    | Excel2YAMLツールを実行するマシン | OSはWindows7。Microsoft Excelを事前に導入済 |
+| コントロールマシン | SHIFT wareを実行するマシン      | OSはCentOS7.1             |
+| ターゲットマシン1 | OS設定を行いたいマシン           | OSはCentOS7.1             |
+| ターゲットマシン2 | OS設定を行いたいマシン           | OSはWindowsServer2012R2   |
 
 ## コントロールマシンのセットアップ
 
