@@ -9,9 +9,9 @@ SHIFT wareを一通り体験してみましょう。
 | マシン名        | 役割                          | 備考                         |
 |:---------------|:-----------------------------|:-----------------------------|
 | ツール実行PC    | Excel2YAMLツールを実行するマシン | OSはWindows7。Microsoft Excelを事前に導入済 |
-| コントロールマシン | SHIFT wareを実行するマシン      | OSはCentOS7.1             |
-| ターゲットマシン1 | OS設定を行いたいマシン           | OSはCentOS7.1             |
-| ターゲットマシン2 | OS設定を行いたいマシン           | OSはWindowsServer2012R2   |
+| コントロールマシン | SHIFT wareを実行するマシン      | OSはCentOS7.1。IPアドレスはxxx.xxx.xxx.xxx  |
+| ターゲットマシン1 | OS設定を行いたいマシン           | OSはCentOS7.1。IPアドレスはxxx.xxx.xxx.xxx  |
+| ターゲットマシン2 | OS設定を行いたいマシン           | OSはWindowsServer2012R2。IPアドレスはxxx.xxx.xxx.xxx |
 
 ## コントロールマシンのセットアップ
 
