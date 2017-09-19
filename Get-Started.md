@@ -146,7 +146,8 @@ ok, changedの数字のみカウントアップされていれば正常に実行
 
 [[リリースページ|https://github.com/SHIFT-ware/shift_ware/releases]]から最新バージョンのExcel2YAMLツールをツール実行PCにダウンロードし、ダブルクリックで開きます。
 
-
+![Excel2YAML_Inventory](https://github.com/SHIFT-ware/shift_ware/wiki/images/Excel2YAML_Inventory_1.PNG)
+![Excel2YAML_Inventory](https://github.com/SHIFT-ware/shift_ware/wiki/images/Excel2YAML_Inventory_2.PNG)
 
 ## Ansible ロールの実行
 
