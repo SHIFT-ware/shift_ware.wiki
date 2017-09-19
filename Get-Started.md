@@ -154,6 +154,7 @@ ok, changedの数字のみカウントアップされていれば正常に実行
 ![Excel2YAML_Inventory](https://github.com/SHIFT-ware/shift_ware/wiki/images/Excel2YAML_Inventory_2.PNG)
 
 「インベントリファイルを作成」ボタンを押下すると「inventory」フォルダにインベントリファイルが出力されます。
+![Excel2YAML_Inventory](https://github.com/SHIFT-ware/shift_ware/wiki/images/Excel2YAML_Inventory_3.PNG)
 
 
 ## パラメータ指定ファイルの作成と配置
