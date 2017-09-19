@@ -209,4 +209,24 @@ total 8
 
 ## Ansible ロールの実行
 
+では、コントロールマシンからAnsibleのロールを実行してみましょう。
+```
+[root@control shift_ware]# pwd
+/root/shift_ware
+[root@control shift_ware]# Shift_Bin/Ansible-play.sh run
+Ansible-play.sh run is doing...
+-----------------------------------------------------
+2017/09/19 15:49:08  [ Ansible run ] start
+・・・
+PLAY RECAP *********************************************************************
+192.168.151.11             : ok=9    changed=3    unreachable=0    failed=0
+192.168.151.12             : ok=19   changed=1    unreachable=0    failed=0
+
+2017/09/19 15:49:38  [ Ansible run ] end
+-----------------------------------------------------
+```
+
+ok, changedの数字のみカウントアップされていれば正常に実行できています。
+ターゲットマシン1にユーザtest1,test2が、ターゲットマシン2にユーザtestuserがそれぞれ追加されていることを確認してみましょう。
+
 ## Serverspec テストコードの実行
