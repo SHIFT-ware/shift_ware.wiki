@@ -144,6 +144,10 @@ ok, changedの数字のみカウントアップされていれば正常に実行
 
 ## インベントリファイルの作成と配置
 
+[[リリースページ|https://github.com/SHIFT-ware/shift_ware/releases]]から最新バージョンのExcel2YAMLツールをツール実行PCにダウンロードし、ダブルクリックで開きます。
+
+
+
 ## Ansible ロールの実行
 
 ## Serverspec テストコードの実行
