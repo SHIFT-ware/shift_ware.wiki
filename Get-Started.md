@@ -173,6 +173,15 @@ drwxr-xr-x. 2 root root 4096 Sep 15 17:00 tools
 
 ## パラメータ指定ファイルの作成と配置
 
+再びツール実行PCでExcel２YAMLツールの「Redhat71」シートを開きます。
+
+「サーバ設定ファイルを作成」ボタンを押下すると「property」フォルダにパラメータ指定ファイルが出力されます。
+
+![Excel2YAML_Inventory](https://github.com/SHIFT-ware/shift_ware/wiki/images/Excel2YAML_Inventory_3.PNG)
+
+出力されたファイル(host_vars/192.168.151.**.yml,properties.yml)は、コントロールマシンに転送しましょう。
+
+
 ## Ansible ロールの実行
 
 ## Serverspec テストコードの実行
