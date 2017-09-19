@@ -173,11 +173,21 @@ drwxr-xr-x. 2 root root 4096 Sep 15 17:00 tools
 
 ## パラメータ指定ファイルの作成と配置
 
-再びツール実行PCでExcel２YAMLツールの「Redhat71」シートを開きます。
+再びツール実行PCでExcel２YAMLツールを開き、今回使用しない「Redhat65」「Win2012」シートを削除します。
+
+次に「Redhat71」シートを開き、「No.1 接続用) ホスト名/IPアドレス」にターゲットマシン1のIPアドレスを記入します。
+また、今回設定しない「No.30 パスワードポリシー」以降の値を削除し、空欄にします。
+
+![Excel2YAML_Property](https://github.com/SHIFT-ware/shift_ware/wiki/images/Excel2YAML_Property_1.PNG)
+
+次に「Win2012R2」シートを開き、「No.1 接続用) ホスト名/IPアドレス」にターゲットマシン1のIPアドレスを記入します。
+また、今回設定しない「No.29 ユーザアカウント制御」以降の値を削除し、空欄にします。
+
+![Excel2YAML_Property](https://github.com/SHIFT-ware/shift_ware/wiki/images/Excel2YAML_Property_2.PNG)
 
 「サーバ設定ファイルを作成」ボタンを押下すると「property」フォルダにパラメータ指定ファイルが出力されます。
 
-![Excel2YAML_Inventory](https://github.com/SHIFT-ware/shift_ware/wiki/images/Excel2YAML_Inventory_3.PNG)
+![Excel2YAML_Property](https://github.com/SHIFT-ware/shift_ware/wiki/images/Excel2YAML_Property_3.PNG)
 
 出力されたファイル(host_vars/192.168.151.**.yml,properties.yml)は、コントロールマシンに転送しましょう。
 
