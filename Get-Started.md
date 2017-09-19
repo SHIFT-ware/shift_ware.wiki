@@ -157,6 +157,19 @@ ok, changedの数字のみカウントアップされていれば正常に実行
 
 ![Excel2YAML_Inventory](https://github.com/SHIFT-ware/shift_ware/wiki/images/Excel2YAML_Inventory_3.PNG)
 
+出力されたファイル(Ansible.1.inventory,Serverspec.1.inventory)は、コントロールマシンに転送しましょう。
+```
+[root@control Shift_Env]# pwd
+/root/shift_ware/Shift_Env
+[root@control Shift_Env]# ls -l
+total 12
+-rw-r--r--. 1 root root 1799 Sep 19 13:57 Ansible.1.inventory
+drwxr-xr-x. 3 root root   18 Sep 15 15:15 files
+drwxr-xr-x. 2 root root   21 Sep 15 15:15 host_vars
+-rw-r--r--. 1 root root    0 Sep 15 15:15 properties.yml
+-rw-r--r--. 1 root root  217 Sep 19 13:57 Serverspec.1.inventory
+drwxr-xr-x. 2 root root 4096 Sep 15 17:00 tools
+```
 
 ## パラメータ指定ファイルの作成と配置
 
