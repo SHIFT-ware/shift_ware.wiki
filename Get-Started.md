@@ -229,4 +229,10 @@ PLAY RECAP *********************************************************************
 ok, changedの数字のみカウントアップされていれば正常に実行できています。
 ターゲットマシン1にユーザtest1,test2が、ターゲットマシン2にユーザtestuserがそれぞれ追加されていることを確認してみましょう。
 
+```
+[root@target1 ~]# cat /etc/passwd | grep test
+test1:x:1000:1002::/home/test1:/bin/bash
+test2:x:1001:1003::/home/test2:/bin/bash
+```
+
 ## Serverspec テストコードの実行
