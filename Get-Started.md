@@ -144,10 +144,19 @@ ok, changedの数字のみカウントアップされていれば正常に実行
 
 ## インベントリファイルの作成と配置
 
-[[リリースページ|https://github.com/SHIFT-ware/shift_ware/releases]]から最新バージョンのExcel2YAMLツールをツール実行PCにダウンロードし、ダブルクリックで開きます。
+[[リリースページ|https://github.com/SHIFT-ware/shift_ware/releases]]から最新バージョンのExcel2YAMLをツール実行PCにダウンロードし、ダブルクリックで開きます。
+
+「Inventory」シートのサーバネーム、リモートユーザ、パスワード列に、ターゲットマシン1、ターゲットマシン2のIPアドレス、ログインユーザ名、ログインパスワードをそれぞれ記入します。また、ターゲットマシン1の行は適用するRole(1-0001_Base)にのみ「◯」、それ以外は「✕」を記入します。
 
 ![Excel2YAML_Inventory](https://github.com/SHIFT-ware/shift_ware/wiki/images/Excel2YAML_Inventory_1.PNG)
+
+同様にターゲットマシン2の行は適用するRole(2-0001_Base)にのみ「◯」、それ以外は「✕」を記入します。
 ![Excel2YAML_Inventory](https://github.com/SHIFT-ware/shift_ware/wiki/images/Excel2YAML_Inventory_2.PNG)
+
+「インベントリファイルを作成」ボタンを押下すると「inventory」フォルダにインベントリファイルが出力されます。
+
+
+## パラメータ指定ファイルの作成と配置
 
 ## Ansible ロールの実行
 
