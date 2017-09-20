@@ -66,7 +66,7 @@ ansible_ssh_port=22
 ```
 PreDevツールを実行します。
 ```
-[root@control shift_ware]# cd ~/shift_ware
+[root@control ~]# cd ~/shift_ware
 [root@control shift_ware]# Shift_Bin/tools/1-9901_PreDev.sh run
 1-9901_PreDev.sh run is doing...
 -----------------------------------------------------
