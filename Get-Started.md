@@ -19,8 +19,7 @@ SHIFT wareを一通り体験してみましょう。
 
 ## コントロールマシンのセットアップ
 
-ターミナルソフトを使ってコントロールマシンへrootユーザで接続し、![セットアップ用スクリプト](https://github.com/SHIFT-ware/shift_ware/wiki/images/control_setup.sh)を適当なディレクトリ(ここでは/root)にコピーして実行します。
-
+ターミナルソフトを使ってコントロールマシンへrootユーザで接続し、[セットアップ用スクリプト](https://github.com/SHIFT-ware/shift_ware/wiki/images/control_setup.sh)を適当なディレクトリ(ここでは/root)にコピーして実行します。
 ```
 [root@control ~]# pwd
 /root
