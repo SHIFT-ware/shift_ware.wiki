@@ -237,3 +237,23 @@ test2:x:1001:1003::/home/test2:/bin/bash
 ![Excel2YAML_Property](https://github.com/SHIFT-ware/shift_ware/wiki/images/Ansible_target2.PNG)
 
 ## Serverspec テストコードの実行
+
+ターゲットマシンが正常に設定されていることをServerspecでテストしてみましょう。
+```
+[root@control shift_ware]# pwd
+/root/shift_ware
+[root@control shift_ware]# Shift_Bin/Spec-play.sh run
+Spec-play.sh run is doing...
+-----------------------------------------------------
+2017/09/20 11:07:27  [ Serverspec run ] start
+・・・
+192.168.151.11:  OK=16   NG=0
+192.168.151.12:  OK=12   NG=0
+
+Finished in 6.16 seconds (files took 0.923 seconds to load)
+12 examples, 0 failures
+
+2017/09/20 11:07:35  [ Serverspec run ] end
+-----------------------------------------------------
+```
+OKの数字のみカウントアップされていればテストは成功です。
