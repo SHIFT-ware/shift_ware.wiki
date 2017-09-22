@@ -18,7 +18,7 @@ Serverspecロールから開発していきます。はじめにロールディ�
 次にこのファイルに目的のテストコードを記載します。
 
 ```
-describe ("check httpd package is installed") do
+describe ("check httpd package") do
   describe package("httpd") do
     it { should be_installed }
   end
@@ -63,7 +63,7 @@ end
 
 ### start 192.168.127.100 serverspec... ###
 
-check httpd package is installed
+check httpd package
   Package "httpd"
     should be installed (FAILED - 1)
 192.168.127.100:         OK=0    NG=1
@@ -145,7 +145,7 @@ PLAY RECAP *********************************************************************
 ```
 ### start 192.168.127.100 serverspec... ###
 
-check httpd package is installed
+check httpd package
   Package "httpd"
     should be installed
 192.168.127.100:         OK=1    NG=0
