@@ -5,7 +5,7 @@
 * [[SHIFTware概観 | Overview]]
 * [[SHIFT ware の使い方 | SHIFT ware の使い方]]
 * [[ロール・ツールインデックス | ロール・ツールインデックス]]
-* [[ロール開発ガイド | Developer Guide]]
+* [[ロール開発ガイド | ロール開発ガイド]]
 * [[ コミュニケーションと貢献 | Communication ]]
 * [[ FAQ | FAQ ]]
 * [[ リリースノート/バグ情報 | Release Notes]] 
