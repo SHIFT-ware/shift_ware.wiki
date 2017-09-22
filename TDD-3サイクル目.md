@@ -53,7 +53,7 @@ end
 Serverspecロールの修正が終わったので、Ansibleロールを修正します。`Ansible/roles/httpd/tasks/main.yml`に以下のタスクを追加します。
 
 ```
-- name: change httpd service state
+- name: change httpd service's autostart setting
   service:
     name: httpd
     enabled: "{{ httpd.enabled }}"
