@@ -46,3 +46,58 @@ end
 ```
 # Shift_Bin/Spec-play.sh run
 ```
+
+## Ansibleの実装
+Serverspecロールの修正が終わったので、Ansibleロールを修正します。`Ansible/roles/httpd/tasks/main.yml`に以下のタスクを追加します。
+
+```
+- name: change httpd service state
+  service:
+    name: httpd
+    state: "{{ httpd.state }}"
+  when: httpd.state is defined
+```
+
+Ansibleロールもパラメータを持つタスクを実装したので、パラメータファイルを作成してみましょう。
+
+```
+# touch Shift_Env/host_vars/192.168.127.100.yml
+```
+
+このファイルに以下の内容を記載します。
+
+```
+httpd:
+  state: stopped
+```
+
+では、Ansibleを実行してみましょう。
+
+```
+# Shift_Bin/Ansible-play.sh run
+```
+
+次にServerspecを実行し、テストが成功することを確認します。
+
+```
+# Shift_Bin/Spec-play.sh run
+```
+
+Serverspecロールと同様に、パラメータを変えたときも想定通りの動作をすることを確認しておきます。`Shift_Env/properties.yml`と`Shift_Env/host_vars/192.168.127.100.yml`のパラメータを共に以下のように書き換えます。
+
+```
+httpd:
+  state: "started"
+```
+
+Ansibleを実行します。
+
+```
+# Shift_Bin/Ansible-play.sh run
+```
+
+Serverspecを実行し、テストが成功することを確認します。
+
+```
+# Shift_Bin/Spec-play.sh run
+```
