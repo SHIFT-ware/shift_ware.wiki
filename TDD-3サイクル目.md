@@ -39,7 +39,8 @@ end
 
 ```
   httpd:
-    state: no
+    state: "started"
+    enabled: no
 ```
 
 そして再度Serverspecを実行し、テストが失敗することを確認します。
