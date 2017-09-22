@@ -28,4 +28,21 @@ end
     state: "started"
 ```
 
-では、Serverspecを実行してみます。
+では、Serverspecを実行し、テストが失敗することを確認します。
+
+```
+# Shift_Bin/Spec-play.sh run
+```
+
+ところで、このままではパラメータ`httpd.state`が`started`だったときのテストしか失敗を確認してません。そこで手動でターゲットのサービス`httpd`を起動した後、パラメータを以下のように修正します。
+
+```
+  httpd:
+    state: "stopped"
+```
+
+そして再度Serverspecを実行し、テストが失敗することを確認します。
+
+```
+# Shift_Bin/Spec-play.sh run
+```
