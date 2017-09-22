@@ -1,4 +1,4 @@
-* [[SHIFT ware とは|]]
+* [[SHIFT ware とは|SHIFT ware とは]]
 * [[Get Started|]]
 * [[SHIFT ware 用語定義|]]
 * [[SHIFT ware 概観|]]
