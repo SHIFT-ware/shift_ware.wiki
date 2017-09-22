@@ -64,7 +64,7 @@ Ansibleロールもパラメータを持つタスクを実装したので、パ�
 
 ```
 httpd:
-  state: stopped
+  state: "started"
   enabled: no
 ```
 
