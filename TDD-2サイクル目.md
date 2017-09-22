@@ -68,7 +68,7 @@ Ansibleロールもパラメータを持つタスクを実装したので、パ�
 
 ```
 httpd:
-  state: stopped
+  state: "stopped"
 ```
 
 では、Ansibleを実行してみましょう。
