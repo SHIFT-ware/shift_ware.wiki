@@ -57,7 +57,7 @@ Serverspecロールの修正が終わったので、Ansibleロールを修正し
   service:
     name: httpd
     enabled: "{{ httpd.enabled }}"
-  when: httpd.state is defined
+  when: httpd.enabled is defined
 ```
 
 Ansibleロールもパラメータを持つタスクを実装したので、パラメータファイルを修正します。ファイル`Shift_Env/host_vars/192.168.127.100.yml`の内容を以下のように修正します。
