@@ -3,7 +3,7 @@
 * Apache HTTP Serverのパッケージ`httpd`をインストールされた状態にする
 
 ## Serverspecの実装
-Serverspecロールから開発していきます。はじめにロールディレクトリ`httpd`を作成します。
+Serverspecロールから開発していきます。はじめにロールディレクトリ`1-0199_httpd`を作成します。
 
 ```
 # mkdir Serverspec/spec/1-0199_httpd
