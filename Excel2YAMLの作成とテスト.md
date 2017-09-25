@@ -18,10 +18,10 @@ httpd:
 
 |変数名|型|複数入力可(Ansible)|複数入力可(Serverspec)|入力必須(Ansible)|入力必須(Serverspec)|入力可(Ansible)|入力可(Serverspec)|対応Role|
 |---|---|---|---|---|---|---|---|---|
-|httpd|Object|FALSE|FALSE|FALSE|FALSE|FALSE|FALSE|httpd|
-|state|String|FALSE|FALSE|FALSE|FALSE|TRUE|TRUE|httpd|
-|enabled|Boolean|FALSE|FALSE|FALSE|FALSE|TRUE|TRUE|httpd|
-|listen_port|Integer|FALSE|FALSE|FALSE|FALSE|TRUE|TRUE|httpd|
+|httpd|Object|FALSE|FALSE|FALSE|FALSE|FALSE|FALSE|1-0199_httpd|
+|state|String|FALSE|FALSE|FALSE|FALSE|TRUE|TRUE|1-0199_httpd|
+|enabled|Boolean|FALSE|FALSE|FALSE|FALSE|TRUE|TRUE|1-0199_httpd|
+|listen_port|Integer|FALSE|FALSE|FALSE|FALSE|TRUE|TRUE|1-0199_httpd|
 
 下図の「-」ボタンをクリックしてセルを非表示にします。
 
