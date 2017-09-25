@@ -1,1 +1,29 @@
-最後にExcel2YAMLに今回作成したロール部分を追加していきます。
+最後にExcel2YAMLに今回作成したロール部分を追加していきます。今回は以下のパラメータを持つロールを作成しました。このパラメータを出力可能になるようExcel2YAMLを機能拡張していきます。
+
+```
+httpd:
+  state:
+  enabled:
+  listen_port:
+```
+
+## パラメータシートの編集
+まず、Excel2YAMLを開いたら、シート「RedHat71」の末尾に4行エントリを追加します。
+
+次に下図の「+」ボタンをクリックして非表示セルを展開します。
+
+追加した行の列「変数名」に今回作成したロールのパラメータを以下のように記載します。このとき、末尾のコロン(:)は入力しないようにします。
+
+その他の列は以下のように入力します。
+
+|変数名|型|複数入力可(Ansible)|複数入力可(Serverspec)|入力必須(Ansible)|入力必須(Serverspec)|入力可(Ansible)|入力可(Serverspec)|対応Role|
+|---|---|---|---|---|---|---|---|---|
+|httpd|Object|FALSE|FALSE|FALSE|FALSE|FALSE|FALSE|httpd|
+|state|String|FALSE|FALSE|FALSE|FALSE|TRUE|TRUE|httpd|
+|enabled|Boolean|FALSE|FALSE|FALSE|FALSE|TRUE|TRUE|httpd|
+|listen_port|Integer|FALSE|FALSE|FALSE|FALSE|TRUE|TRUE|httpd|
+
+下図の「-」ボタンをクリックしてセルを非表示にします。
+
+## インベントリシートの編集
+インベントリシート「Inventory」を表示します。その後下図のように末尾にロール「httpd」を追加します。
