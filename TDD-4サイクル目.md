@@ -3,7 +3,7 @@
 * サービス`httpd`のListenポートをTCPの任意の番号にする
 
 ## Serverspecの実装
-Serverspecロールを修正していきます。以下のテストを`Serverspec/spec/httpd/httpd_spec.rb`に追加します。
+Serverspecロールを修正していきます。以下のテストを`Serverspec/spec/1-0199_httpd/httpd_spec.rb`に追加します。
 
 ```
 describe ("check httpd service's port is listened"), if: property[:httpd][:listen_port] != nil do
@@ -46,7 +46,7 @@ end
 ```
 
 ## Ansibleの実装
-Serverspecロールの修正が終わったので、Ansibleロールを修正します。`Ansible/roles/httpd/tasks/main.yml`に以下のタスクを追加します。
+Serverspecロールの修正が終わったので、Ansibleロールを修正します。`Ansible/roles/1-0199_httpd/tasks/main.yml`に以下のタスクを追加します。
 
 ```
 - name: change httpd service's listen port
@@ -58,11 +58,11 @@ Serverspecロールの修正が終わったので、Ansibleロールを修正し
   when: httpd.listen_port is defined
 ```
 
-handlerを呼ぶようにタスクを記載したので、該当handlerも実装していきます。まずファイル`Ansible/roles/httpd/handlers/main.yml`を作成します。
+handlerを呼ぶようにタスクを記載したので、該当handlerも実装していきます。まずファイル`Ansible/roles/1-0199_httpd/handlers/main.yml`を作成します。
 
 ```
-# mkdir Ansible/roles/httpd/handlers
-# touch Ansible/roles/httpd/handlers/main.yml
+# mkdir Ansible/roles/1-0199_httpd/handlers
+# touch Ansible/roles/1-0199_httpd/handlers/main.yml
 ```
 
 次にこのファイルに以下を記載します。
