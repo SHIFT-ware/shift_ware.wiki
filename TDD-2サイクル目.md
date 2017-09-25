@@ -3,7 +3,7 @@
 * サービス`httpd`を任意の起動状態にする
 
 ## Serverspecの実装
-TDDにしたがい、Serverspecロールを修正していきます。以下のテストを`Serverspec/spec/httpd/httpd_spec.rb`に追加します。
+TDDにしたがい、Serverspecロールを修正していきます。以下のテストを`Serverspec/spec/1-0199_httpd/httpd_spec.rb`に追加します。
 
 ```
 describe ("check httpd service state is started"), if: property[:httpd][:state] == "started" do
@@ -48,7 +48,7 @@ end
 ```
 
 ## Ansibleの実装
-Serverspecロールの修正が終わったので、Ansibleロールを修正します。`Ansible/roles/httpd/tasks/main.yml`に以下のタスクを追加します。
+Serverspecロールの修正が終わったので、Ansibleロールを修正します。`Ansible/roles/1-0199_httpd/tasks/main.yml`に以下のタスクを追加します。
 
 ```
 - name: change httpd service state
