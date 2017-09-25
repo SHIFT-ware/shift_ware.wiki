@@ -35,7 +35,8 @@ end
 ```
   httpd:
     state: "started"
-    enabled: 10080
+    enabled: yes
+    listen_port: 10080
 ```
 
 そして再度Serverspecを実行し、テストが失敗することを確認します。
