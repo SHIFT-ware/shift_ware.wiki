@@ -52,7 +52,7 @@ Serverspecロールの修正が終わったので、Ansibleロールを修正し
 - name: change httpd service's listen port
   lineinfile:
     dest: /etc/httpd/conf/httpd.conf
-    regexp: "?#Listen .*"
+    regexp: "#?Listen .*"
     line: "Listen {{ httpd.listen_port }}"
   notify: restart httpd
   when: httpd.listen_port is defined
