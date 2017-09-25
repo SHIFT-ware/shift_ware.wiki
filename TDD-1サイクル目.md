@@ -38,7 +38,7 @@ end
 ```
 - :name: 192.168.127.100
   :roles:
-     - 1-0199_httpd
+    - 1-0199_httpd
   :conn_user: root
   :conn_password: password
 ```
