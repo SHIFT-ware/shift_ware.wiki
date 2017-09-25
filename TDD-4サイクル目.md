@@ -50,7 +50,7 @@ Serverspecロールの修正が終わったので、Ansibleロールを修正し
 
 ```
 - name: change httpd service's listen port
-  lineinfile
+  lineinfile:
     dest: /etc/httpd/conf/httpd.conf
     regexp: "?#Listen .*"
     line: "Listen {{ httpd.listen_port }}"
