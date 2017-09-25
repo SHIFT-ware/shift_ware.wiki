@@ -6,13 +6,13 @@
 Serverspecロールから開発していきます。はじめにロールディレクトリ`httpd`を作成します。
 
 ```
-# mkdir Serverspec/spec/httpd
+# mkdir Serverspec/spec/1-0199_httpd
 ```
 
 次にその中にテストコードを記載していくファイル`httpd_spec.rb`を作成します。ファイル名は`*_spec.rb`の形式になっている必要があります。
 
 ```
-# touch Serverspec/spec/httpd/httpd_spec.rb
+# touch Serverspec/spec/1-0199_httpd/httpd_spec.rb
 ```
 
 次にこのファイルに目的のテストコードを記載します。
@@ -72,16 +72,16 @@ check httpd package
 ```
 
 ## Ansibleの実装
-次にAnsibleロールの開発をしていきます。まず、ロールディレクトリ`httpd`と最低限必要なディレクトリである`tasks`を作成します。
+次にAnsibleロールの開発をしていきます。まず、ロールディレクトリ`1-0199_httpd`と最低限必要なディレクトリである`tasks`を作成します。
 
 ```
-# mkdir -p Ansible/roles/httpd/tasks
+# mkdir -p Ansible/roles/1-0199_httpd/tasks
 ```
 
 Ansibleのタスクを記載していくファイルとなる`main.yml`を作成します。
 
 ```
-# touch Ansible/roles/httpd/tasks/main.yml
+# touch Ansible/roles/1-0199_httpd/tasks/main.yml
 ```
 
 次にこのファイルに目的のコードを記載していきます。
@@ -97,11 +97,11 @@ Ansibleのタスクを記載していくファイルとなる`main.yml`を作成
 これでAnsibleロールの実装は終了ですが、ロールを実行するplaybookに修正を加える必要があります。ファイル`Ansible/site.yml`を開き、末尾に以下の内容を記載します。
 
 ```
-- name: httpd
-  hosts: httpd_GROUP
+- name: 1-0199_httpd
+  hosts: 1-0199_httpd_GROUP
   become: yes
   roles:
-    - httpd
+    - 1-0199_httpd
 ```
 
 また、Serverspec同様、インベントリファイルの作成も必要です。インベントリを記載するファイルを作成します。
@@ -113,10 +113,10 @@ Ansibleのタスクを記載していくファイルとなる`main.yml`を作成
 次に、このファイルにロール`httpd`を実行するインベントリを記載します。
 
 ```
-[httpd_GROUP]
+[1-0199_httpd_GROUP]
 192.168.127.100 ansible_user=root ansible_ssh_pass=password
 [linux:children]
-httpd_GROUP
+1-0199_httpd_GROUP
 [linux:vars]
 ansible_ssh_port = 22
 ```
