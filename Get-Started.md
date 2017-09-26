@@ -84,6 +84,18 @@ ok, changedの数字のみカウントアップされていれば正常に実行
 
 ## ターゲットマシン2のセットアップ
 
+ツール実行PCでhttps://gallery.technet.microsoft.com/Hyper-V-Network-VSP-Bind-cf937850からダウンロードした「Microsoft_Nvspbind_package.EXE」を実行し、展開されたファイル「nvspbind.exe」を取り出します。また、http://support.microsoft.com/kb/2842230から「Windows8-RT-KB2842230-x64.msu」をダウンロードします。取得したファイルはコントロールマシンのAnsible/tools/2-9901_PreDev/filesに配置しておきましょう。
+```
+[root@control ~]# ls -l shift_ware/Ansible/tools/2-9901_PreDev/files/
+total 2388
+-rw-r--r--. 1 root root   74752 Sep 15 15:15 nvspbind.exe
+-rw-r--r--. 1 root root 2363568 Sep 15 15:15 Windows8-RT-KB2842230-x64.msu
+```
+次にConfigureRemotingForAnsible.ps1をコントロールマシンに配置しておきましょう。
+```
+[root@control ~]# cd ~/shift_ware
+[root@control shift_ware]# curl -o Ansible/tools/2-9901_PreDev/PSscripts/ConfigureRemotingForAnsible.ps1 https://raw.githubusercontent.com/ansible/ansible/devel/examples/scripts/ConfigureRemotingForAnsible.ps1
+```
 リモートデスクトップを使ってターゲットマシン2にAdministratorユーザでログインし、コントロールマシンにダウンロードしたSHIFT wareから以下のフォルダをコピーします。
 ```
 /root/shift_ware/Ansible/tools/2-9901_PreDev/PSscripts
