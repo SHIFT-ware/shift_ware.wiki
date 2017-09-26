@@ -23,6 +23,12 @@ SHIFT wareを一通り体験してみましょう。
 ```
 [root@control ~]# pwd
 /root
+[root@control ~]# curl -o control_setup.sh https://raw.githubusercontent.com/wiki/SHIFT-ware/shift_ware
+/images/control_setup.sh
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100  1809  100  1809    0     0  14321      0 --:--:-- --:--:-- --:--:-- 14357
+[root@control ~]# chmod 755 control_setup.sh
 [root@control ~]# ./control_setup.sh
 ```
 スクリプトの実行が完了したら、必要なツール(Ansible,Serverspec等)がイントールされていることを確認しましょう。
