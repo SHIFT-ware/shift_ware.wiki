@@ -10,6 +10,7 @@ if [ -n "PROXY" ]; then
 fi
 yum install -y bzip2 gcc gcc-c++ git glibc-headers libffi-devel libyaml-devel openssl-devel python-devel readline readline-devel sqlite-devel zlib zlib-devel
 curl -kL https://bootstrap.pypa.io/get-pip.py | python
+pip install wheel==0.29.0 --upgrade
 pip install paramiko==2.0.2 --upgrade
 pip install pywinrm==0.1.1 --upgrade
 pip install Jinja2==2.8 --upgrade
