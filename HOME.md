@@ -2,7 +2,6 @@
 * [[SHIFT wareとは|SHIFT ware とは]]
 * [[Get Started | Get Started]]
 * [[SHIFTware用語定義 | SHIFTware用語定義]]
-* [[SHIFTware概観 | SHIFTware概観]]
 * [[SHIFT ware の使い方 | SHIFT ware の使い方]]
 * [[ロール・ツールインデックス | ロール・ツールインデックス]]
 * [[ロール開発ガイド | ロール開発ガイド]]
