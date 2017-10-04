@@ -1,7 +1,6 @@
 #!/bin/bash
 SCRIPT_DIR=$(cd $(dirname $0);pwd)
-export PROXY='http://xxx.xxx.xxx.xxx:xxxx'
-if [ -n "PROXY" ]; then
+if [ -n "$PROXY" ]; then
   echo proxy=${PROXY} >> /etc/yum.conf
   export http_proxy=${PROXY}
   export https_proxy=${PROXY}
@@ -17,7 +16,7 @@ pip install Jinja2==2.8 --upgrade
 pip install PyYAML==3.12 --upgrade
 pip install setuptools==28.6.1 --upgrade
 pip install pycrypto==2.6.1 --upgrade
-if [ -n "PROXY" ]; then
+if [ -n "$PROXY" ]; then
   git config --global http.proxy ${PROXY}
   git config --global https.proxy ${PROXY}
 fi
