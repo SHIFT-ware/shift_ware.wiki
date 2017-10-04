@@ -21,6 +21,7 @@ SHIFT wareを一通り体験してみましょう。
 
 ターミナルソフトを使ってコントロールマシンへrootユーザで接続し、[セットアップ用スクリプト](https://github.com/SHIFT-ware/shift_ware/wiki/images/control_setup.sh)を適当なディレクトリ(ここでは/root)にコピーして実行します。
 ```
+[root@control ~]# export PROXY=http://(プロキシサーバアドレス):(プロキシサーバポート番号) ★プロキシ設定が必要な環境のみ実行
 [root@control ~]# pwd
 /root
 [root@control ~]# curl -o control_setup.sh https://raw.githubusercontent.com/wiki/SHIFT-ware/shift_ware
