@@ -19,11 +19,14 @@ SHIFT wareを一通り体験してみましょう。
 
 ## コントロールマシンのセットアップ
 
-ターミナルソフトを使ってコントロールマシンへrootユーザで接続し、[セットアップ用スクリプト](https://github.com/SHIFT-ware/shift_ware/wiki/images/control_setup.sh)を適当なディレクトリ(ここでは/root)にコピーして実行します。
+ターミナルソフトを使ってコントロールマシンへrootユーザで接続します。 また、インターネットへの接続にプロキシ設定が必要な環境の場合は環境変数PROXYにプロキシサーバの設定を行います。
 ```
-[root@control ~]# export PROXY=http://(プロキシサーバアドレス):(ポート番号) ★プロキシ設定が必要な環境のみ実行
 [root@control ~]# pwd
 /root
+[root@control ~]# export PROXY=http://(プロキシサーバアドレス):(ポート番号)
+```
+[セットアップ用スクリプト](https://github.com/SHIFT-ware/shift_ware/wiki/images/control_setup.sh)を適当なディレクトリ(ここでは/root)にコピーして実行します。
+```
 [root@control ~]# curl -o control_setup.sh https://raw.githubusercontent.com/wiki/SHIFT-ware/shift_ware
 /images/control_setup.sh
   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
