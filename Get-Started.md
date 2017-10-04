@@ -33,6 +33,7 @@ SHIFT wareを一通り体験してみましょう。
 100  1809  100  1809    0     0  14321      0 --:--:-- --:--:-- --:--:-- 14357
 [root@control ~]# chmod 755 control_setup.sh
 [root@control ~]# ./control_setup.sh
+[root@control ~]# source ~/.bash_profile
 ```
 スクリプトの実行が完了したら、必要なツール(Ansible,Serverspec等)がイントールされていることを確認しましょう。
 ```
