@@ -27,8 +27,7 @@ SHIFT wareを一通り体験してみましょう。
 ```
 [セットアップ用スクリプト](https://github.com/SHIFT-ware/shift_ware/wiki/images/control_setup.sh)を適当なディレクトリ(ここでは/root)にコピーして実行します。
 ```
-[root@control ~]# curl -o control_setup.sh https://raw.githubusercontent.com/wiki/SHIFT-ware/shift_ware
-/images/control_setup.sh
+[root@control ~]# curl -o control_setup.sh https://raw.githubusercontent.com/wiki/SHIFT-ware/shift_ware/images/control_setup.sh
   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
                                  Dload  Upload   Total   Spent    Left  Speed
 100  1809  100  1809    0     0  14321      0 --:--:-- --:--:-- --:--:-- 14357
