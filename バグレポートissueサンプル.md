@@ -24,7 +24,7 @@
 
 - Ansible
 - 1-0001_Base
--  shift_ware/Ansible/roles/1-0001_Base/tasks/Base/ID/1-0001-24_OSUser.yml
+- shift_ware/Ansible/roles/1-0001_Base/tasks/Base/ID/1-0001-24_OSUser.yml
 
 **SHIFT ware VERSION**
 
