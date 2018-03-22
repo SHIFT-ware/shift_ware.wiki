@@ -3,3 +3,4 @@
 * [[SHIFT ware のインストール|インストール]]
 * [[SHIFT ware のディレクトリ構造|ディレクトリ構造]]
 * [[SHIFT ware の実行方法|実行方法]]
+* [[SHIFT ware の認証|認証]]
