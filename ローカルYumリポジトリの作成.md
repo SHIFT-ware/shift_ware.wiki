@@ -7,7 +7,7 @@
 * ターゲットにYumリポジトリを作成
 * HTTPプロトコルに対応したYumリポジトリサーバの起動
 
-具体的な実行方法はツールの[[README |(https://github.com/SHIFT-ware/shift_ware/tree/develop/Ansible/tools/1-9908_RepoUp]]をご覧ください。
+具体的な実行方法はツールの[[README | https://github.com/SHIFT-ware/shift_ware/tree/develop/Ansible/tools/1-9908_RepoUp]]をご覧ください。
 
 ## repoファイルの配布方法
 
@@ -16,7 +16,7 @@
 * ターゲットにrepoファイルの配布
 * 既存repoファイルの別ディレクトリへの退避
 
-具体的な実行方法はツールの[[README |(https://github.com/SHIFT-ware/shift_ware/tree/develop/Ansible/tools/1-9910_RepofilePut]]をご覧ください。
+具体的な実行方法はツールの[[README | https://github.com/SHIFT-ware/shift_ware/tree/develop/Ansible/tools/1-9910_RepofilePut]]をご覧ください。
 
 ## repoファイルの削除方法
 
@@ -25,7 +25,7 @@ RPMパッケージのインストールが終了し、元のrepoファイルを�
 * ツール「1-9910_RepofilePut」で配布したrepoファイルの削除
 * 別ディレクトリに退避したrepoファイルの復元
 
-具体的な実行方法はツールの[[README |(https://github.com/SHIFT-ware/shift_ware/tree/develop/Ansible/tools/1-9911_RepofileRemove]]をご覧ください。
+具体的な実行方法はツールの[[README | https://github.com/SHIFT-ware/shift_ware/tree/develop/Ansible/tools/1-9911_RepofileRemove]]をご覧ください。
 
 ## Yumリポジトリの削除方法
 
@@ -34,4 +34,4 @@ RPMパッケージのインストールが終了し、元のrepoファイルを�
 * ターゲットのYumリポジトリサーバを停止
 * ターゲットのYumリポジトリを削除
 
-具体的な実行方法はツールの[[README |(https://github.com/SHIFT-ware/shift_ware/tree/develop/Ansible/tools/1-9909_RepoDestroy]]をご覧ください。
+具体的な実行方法はツールの[[README | https://github.com/SHIFT-ware/shift_ware/tree/develop/Ansible/tools/1-9909_RepoDestroy]]をご覧ください。
