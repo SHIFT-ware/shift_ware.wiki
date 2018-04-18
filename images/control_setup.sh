@@ -10,11 +10,11 @@ fi
 yum install -y bzip2 gcc gcc-c++ git glibc-headers libffi-devel libyaml-devel openssl-devel python-devel readline readline-devel sqlite-devel zlib zlib-devel
 curl -kL https://bootstrap.pypa.io/get-pip.py | python
 pip install wheel==0.29.0 --upgrade
-pip install paramiko==2.0.2 --upgrade
-pip install pywinrm==0.1.1 --upgrade
-pip install Jinja2==2.8 --upgrade
+pip install paramiko==2.3.1 --upgrade
+pip install pywinrm==0.2.2 --upgrade
+pip install Jinja2==2.9.6 --upgrade
 pip install PyYAML==3.12 --upgrade
-pip install setuptools==28.6.1 --upgrade
+pip install setuptools==36.6.0 --upgrade
 pip install pycrypto==2.6.1 --upgrade
 if [ -n "$PROXY" ]; then
   git config --global http.proxy ${PROXY}
@@ -28,13 +28,13 @@ export PATH=${PATH}:${PATH_DIR}
 rbenv install 2.3.0
 rbenv rehash
 rbenv global 2.3.0
-gem install serverspec -v 2.37.0
-gem install activesupport -v 5.0.0.1
+gem install serverspec -v 2.41.3
+gem install activesupport -v 5.1.4
 gem install winrm -v 1.8.0
-gem install httpclient -v 2.8.2.4
+gem install httpclient -v 2.8.3
 gem install pry
 cd ${SCRIPT_DIR}/Ansible
-git checkout -b v2.0.0.1-1  refs/tags/v2.0.0.1-1
+git checkout -b v2.4.3.0-1 refs/tags/v2.4.3.0-1
 git submodule update --init --recursive
 sed -e "s/rm -r /rm -rf /g" ${SCRIPT_DIR}/Ansible/hacking/env-setup -i
 echo "export PATH=\$PATH:${PATH_DIR}" >> ${HOME}/.bash_profile
